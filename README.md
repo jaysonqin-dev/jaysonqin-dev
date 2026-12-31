@@ -6,7 +6,7 @@ Applied AI engineer in Vancouver, BC. I put AI agents in front of real users, th
 
 ## In real use
 
-- **[An AI analyst for a product R&D team](https://jaysonqin-dev.github.io/work/team-agent.html)**, built in Copilot Studio with tools for Smartsheet, Power BI and Snowflake. About five leaders have used it since September. By my estimate, a leadership report that took two to three days now takes about half a day.
+- **[An AI analyst for a product R&D team](https://jaysonqin-dev.github.io/work/team-agent.html)**, built in Copilot Studio with tools for Smartsheet, Power BI and Snowflake. About five leaders have used it since September. By my estimate, a leadership report that took a week now takes about half a day.
 - **[My own analyst agent](https://jaysonqin-dev.github.io/work/personal-agent.html)**, used daily: about 200 rules, built up from real corrections.
 - **A document-extraction pipeline** in Power Automate that saved at least ten minutes per run, about 70 runs a quarter (my estimate). It has been paused since December, when the environment's hosted AI capacity ran out.
 
